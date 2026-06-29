@@ -138,10 +138,12 @@ let mixed = [4, '2', 5, '8', '9', 0, 1];
 
 for (let i = 0; i < mixed.length; i++) {
 
-  if (typeof mixed[i] === 'number' && mixed[i] % 2 === 0) {
-    console.log('even')
-  } else if (mixed[i] % 2 !== 0) {
-    console.log('odd')
+  if (typeof mixed[i] === 'number') {
+    if (mixed[i] % 2 === 0) {
+      console.log('even');
+    } else {
+      console.log('odd');
+    }
   } else {
     console.log('not number');
   }
