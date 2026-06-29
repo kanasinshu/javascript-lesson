@@ -41,11 +41,11 @@ let playerList = [
 console.log(playerList[1].favorites[1]);
 
 //Q.5
-let johnAge = playerList[0].age;
-let bobAge = playerList[1].age;
-let michaelAge = playerList[2].age;
-let totalAge = johnAge + bobAge + michaelAge;
-let averageAge = totalAge / 3;
+let totalAge = 0;
+for (let i = 0; i < playerList.length; i++) {
+  totalAge += playerList[i].age;
+}
+let averageAge = totalAge / playerList.length;
 console.log(averageAge);
 
 //Q.6
@@ -140,7 +140,7 @@ for (let i = 0; i < mixed.length; i++) {
 
   if (typeof mixed[i] === 'number' && mixed[i] % 2 === 0) {
     console.log('even')
-  } else if (typeof mixed[i] === 'number' && mixed[i] % 2 !== 0) {
+  } else if (mixed[i] % 2 !== 0) {
     console.log('odd')
   } else {
     console.log('not number');
