@@ -97,9 +97,52 @@ let result = calc.remainder(5, 3);
 console.log('5を3で割った余りは' + result + 'です。');
 
 //Q.10
-function foo() {
-  let x = 1;
-}
-console.log(x);
+// function foo() {
+//   let x = 1;
+// }
+// console.log(x);
 //今回定義したのはローカル変数と呼ばれるもので、ローカル変数はその関数内でしか参照ができません。
 //その参照ができる範囲のことをスコープと呼び、今回は、スコープ外からの参照となりエラーになります。
+
+//応用
+//Q.1
+console.log(Math.floor(Math.random() * 10));
+
+//Q.2 コールバック関数
+let greeting = function() {
+    console.log('Hello World!');
+  }
+
+setTimeout(greeting, 3000);
+
+//Q.3 if
+let num = 0;
+
+if (num > 0) {
+  console.log('num is greater than 0');
+} else if (num < 0) {
+  console.log('num is less than 0');
+} else if (num === 0) {
+  console.log('num is 0');
+}
+
+//Q.4 for
+let numbers = [];
+for (let i = 0; i < 100; i++) {
+  numbers[i] = i;
+}
+  console.log(numbers);
+
+//Q.5 for x if
+let mixed = [4, '2', 5, '8', '9', 0, 1];
+
+for (let i = 0; i < mixed.length; i++) {
+
+  if (typeof mixed[i] === 'number' && mixed[i] % 2 === 0) {
+    console.log('even')
+  } else if (typeof mixed[i] === 'number' && mixed[i] % 2 !== 0) {
+    console.log('odd')
+  } else {
+    console.log('not number');
+  }
+}
